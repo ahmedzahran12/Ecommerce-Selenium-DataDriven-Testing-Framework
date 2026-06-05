@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="classes" thread-count="3" name="All Test Suite">
+    <listeners>
+        <listener class-name="listeners.Listeners"/>
+    </listeners>
+    <test name="All Tests">
+        <classes>
+            <class name="tests.checkoutTests.CheckoutHappyPathTests"/>
+            <class name="tests.checkoutTests.CheckoutNegativeTests"/>
+            <class name="tests.loginTests.LoginTest"/>
+            <class name="tests.registerTests.RegisterTest"/>
+        </classes>
+    </test>
+</suite>

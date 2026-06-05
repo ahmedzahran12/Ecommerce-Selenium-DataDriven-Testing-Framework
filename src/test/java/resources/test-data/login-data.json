@@ -1,0 +1,42 @@
+[
+  {
+    "scenario": "Valid Login",
+    "email": "example1525@gmail.com",
+    "password": "Example_1234",
+    "isValidUser": true,
+    "expectedMessage": "",
+    "errorType": ""
+  },
+  {
+    "scenario": "Invalid Password",
+    "email": "example1525@gmail.com",
+    "password": "WrongPassword!",
+    "isValidUser": false,
+    "expectedMessage": "Incorrect email or password.",
+    "errorType": "Toast"
+  },
+  {
+    "scenario": "Blank Email",
+    "email": "",
+    "password": "Password_123",
+    "isValidUser": false,
+    "expectedMessage": "*Email is required",
+    "errorType": "Field"
+  },
+  {
+    "scenario": "Blank Password",
+    "email": "example1525@gmail.com",
+    "password": "",
+    "isValidUser": false,
+    "expectedMessage": "*Password is required",
+    "errorType": "Field"
+  },
+  {
+    "scenario": "Invalid Email Format",
+    "email": "example1525gmail.com",
+    "password": "Example_1234",
+    "isValidUser": false,
+    "expectedMessage": "*Enter Valid Email",
+    "errorType": "Field"
+  }
+]

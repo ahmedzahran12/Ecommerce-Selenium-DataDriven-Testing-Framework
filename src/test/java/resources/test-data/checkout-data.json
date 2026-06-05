@@ -1,0 +1,16 @@
+[
+  {
+    "email": "example1525@gmail.com",
+    "password": "Example_1234",
+    "product": "ZARA COAT 3",
+    "country": "India"
+  },
+  {
+    "email": "ahmed1241@gmail.com",
+    "password":"Ahmed_1245",
+    "product": "ADIDAS ORIGINAL",
+    "country": "Egypt"
+
+
+  }
+]
